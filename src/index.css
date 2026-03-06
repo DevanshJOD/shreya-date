@@ -1,0 +1,158 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+margin:0;
+height:100vh;
+font-family:'Orbitron',sans-serif;
+background:linear-gradient(135deg,#0f172a,#1e3a8a);
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+overflow:hidden;
+cursor:url("/f1-cursor.png"),auto;
+}
+
+/* glass card */
+
+.glassCard{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(18px);
+padding:60px;
+border-radius:25px;
+border:1px solid rgba(255,255,255,0.15);
+box-shadow:0 20px 40px rgba(0,0,0,0.6);
+text-align:center;
+max-width:650px;
+}
+
+/* popup */
+
+.popup{
+position:fixed;
+top:40px;
+left:50%;
+transform:translateX(-50%);
+background:#38bdf8;
+color:black;
+padding:16px 34px;
+border-radius:14px;
+font-weight:bold;
+box-shadow:0 8px 25px rgba(0,0,0,0.5);
+}
+
+/* buttons */
+
+.bigButton{
+padding:18px 45px;
+font-size:20px;
+border-radius:16px;
+border:none;
+cursor:pointer;
+transition:all 0.3s ease;
+font-weight:600;
+}
+
+/* yes button */
+
+.yesBtn{
+background:linear-gradient(135deg,#38bdf8,#6366f1);
+color:white;
+box-shadow:0 8px 25px rgba(56,189,248,0.6);
+}
+
+.yesBtn:hover{
+transform:scale(1.1);
+box-shadow:0 10px 40px rgba(56,189,248,0.9);
+}
+
+/* no button */
+
+.noBtn{
+background:#475569;
+color:white;
+}
+
+/* floating hearts */
+
+.heart{
+position:absolute;
+font-size:22px;
+animation:float 7s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+30%{
+opacity:1;
+}
+100%{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+
+/* victory text */
+
+.winText{
+font-size:60px;
+font-weight:bold;
+color:#f472b6;
+animation:pulse 1s infinite alternate;
+}
+
+@keyframes pulse{
+from{transform:scale(1);}
+to{transform:scale(1.1);}
+}
+
+/* smoke */
+
+.smoke{
+position:absolute;
+width:14px;
+height:14px;
+border-radius:50%;
+background:rgba(255,255,255,0.6);
+filter:blur(3px);
+animation:smokeFloat 1.2s linear forwards;
+}
+
+@keyframes smokeFloat{
+0%{
+opacity:0.9;
+transform:scale(1) translateX(0);
+}
+100%{
+opacity:0;
+transform:scale(2) translateX(-120px);
+}
+}
+
+/* flames */
+
+.flame{
+position:absolute;
+width:10px;
+height:10px;
+background:orange;
+border-radius:50%;
+filter:blur(2px);
+animation:flameMove 0.6s linear forwards;
+}
+
+@keyframes flameMove{
+0%{
+opacity:1;
+transform:translateX(0);
+}
+100%{
+opacity:0;
+transform:translateX(-60px);
+}
+}
